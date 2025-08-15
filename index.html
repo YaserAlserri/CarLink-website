@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>كارلينك للسيارات</title>
+  <meta name="description" content="عرض صور السيارات مع الأسعار والوصف، بالإضافة إلى استمارة تسجيل دخول وقسم تواصل.">
+  <!-- سنضيف CSS في المرحلة التالية -->
+  <!-- <link rel="stylesheet" href="css/style.css"> -->
+</head>
+<body>
+
+  <!-- شريط علوي / Navbar -->
+  <header>
+    <nav aria-label="الملاحة الرئيسية">
+      <!-- ابقينا الـNavbar بالمطلوب فقط: رابط تواصلوا معنا -->
+      <a href="#contact">تواصلوا معنا</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- قسم السيارات: صور + سعر + وصف -->
+    <section id="cars" aria-label="السيارات">
+      <h1>السيارات</h1>
+
+      <!-- بطاقة 1 -->
+      <article class="car-card">
+        <img src="d:\مستوى ثالث\تصميم ويب\عملي\CarStoreProject\ToyotaCamry.jpeg" alt="سيارة سيدان بيضاء من الأمام">
+        <h3>تويوتا كامري</h3>
+        <p class="price">59,000  ريال سعودي</p>
+        <p class="desc">سيدان عملية واقتصادية، مناسبة للاستخدام اليومي.</p>
+      </article>
+
+      <!-- بطاقة 2 -->
+      <article class="car-card">
+        <img src="d:\مستوى ثالث\تصميم ويب\عملي\CarStoreProject\HyundaiElantra.jpg" alt="سيارة سيدان رمادية من الجانب">
+        <h3>هيونداي إلنترا</h3>
+        <p class="price">55,000 ريال سعودي</p>
+        <p class="desc">راحة داخلية جيدة وصرف وقود ممتاز.</p>
+      </article>
+
+      <!-- بطاقة 3 -->
+      <article class="car-card">
+        <img src="d:\مستوى ثالث\تصميم ويب\عملي\CarStoreProject\KiaSportage.webp" alt="سيارة SUV سوداء في الشارع">
+        <h3>كيا سبورتاج</h3>
+        <p class="price">110,000 ريال سعودي</p>
+        <p class="desc">سيارة SUV مريحة للعائلة والرحلات القصيرة.</p>
+      </article>
+
+      <!-- بطاقة 4 -->
+      <article class="car-card">
+        <img src="d:\مستوى ثالث\تصميم ويب\عملي\CarStoreProject\BMW5Series.jpg" alt="سيارة سيدان فاخرة رمادية">
+        <h3>بي إم دبليو الفئة الخامسة</h3>
+        <p class="price">235,000 ريال سعودي</p>
+        <p class="desc">فخامة ألمانية وراحة عالية في السفر.</p>
+      </article>
+
+      <!-- بطاقة 5 -->
+      <article class="car-card">
+        <img src="d:\مستوى ثالث\تصميم ويب\عملي\CarStoreProject\MercedesBenzC200.webp" alt="سيارة سيدان بيضاء">
+        <h3>مرسيدس C200</h3>
+        <p class="price">198,000 ريال سعودي</p>
+        <p class="desc">توازن بين الفخامة والعملية، مواصفات مميزة.</p>
+      </article>
+
+      <!-- بطاقة 6 -->
+      <article class="car-card">
+        <img src="d:\مستوى ثالث\تصميم ويب\عملي\CarStoreProject\FordMustang.jpg" alt="سيارة كوبيه حمراء">
+        <h3>فورد موستانج</h3>
+        <p class="price">120,000 ريال سعودي</p>
+        <p class="desc">قيادة ممتعة لعشّاق الأداء والإحساس الرياضي.</p>
+      </article>
+    </section>
+
+    <!-- استمارة تسجيل الدخول -->
+    <section id="login" aria-label="تسجيل الدخول">
+      <h2>تسجيل الدخول</h2>
+      <form id="loginForm" action="#" method="post">
+        <div>
+          <label for="loginEmail">البريد الإلكتروني</label>
+          <input id="loginEmail" name="email" type="email" placeholder="name@example.com" required>
+        </div>
+
+        <div>
+          <label for="loginPassword">كلمة المرور</label>
+          <input id="loginPassword" name="password" type="password" placeholder="••••••" required>
+        </div>
+
+        <div>
+          <input id="remember" name="remember" type="checkbox">
+          <label for="remember">تذكّرني</label>
+        </div>
+
+        <button type="submit">تسجيل الدخول</button>
+
+        <!-- رسالة حالة سنستخدمها لاحقًا بالـJS -->
+        <p id="loginMessage" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- قسم تواصل (هدف رابط الـNavbar) -->
+    <section id="contact" aria-label="تواصلوا معنا">
+      <h2>تواصلوا معنا</h2>
+      <ul>
+        <li><strong>الهاتف:</strong> <a href="tel:+9675XXXXXXX">+967 5X XX XX XX</a></li>
+        <li><strong>واتساب:</strong> <a href="https://wa.me/9675XXXXXXX" target="_blank" rel="noopener">إرسال رسالة واتساب</a></li>
+        <li><strong>البريد:</strong> <a href="mailto:info@example.com">info@example.com</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 كارلينك للسيارات</p>
+  </footer>
+
+  <!-- سنضيف JavaScript في المرحلة التالية -->
+  <!-- <script src="js/app.js" defer></script> -->
+</body>
+</html>
